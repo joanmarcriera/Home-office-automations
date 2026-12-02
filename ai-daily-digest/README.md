@@ -1,5 +1,130 @@
 # AI Daily Digest
 
+## 📅 Digest for 2026-12-01
+
+## Digest fallback for 2026-12-01
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) (OpenAI Blog)
+2. [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) (OpenAI Blog)
+3. [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots) (OpenAI Blog)
+4. [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) (Google AI Blog)
+5. [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) (Google AI Blog)
+6. [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) (Hugging Face Blog)
+7. [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) (Hugging Face Blog)
+8. [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) (Hugging Face Blog)
+9. [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models) (Hugging Face Blog)
+10. [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa) (Hugging Face Blog)
+11. [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland) (Hugging Face Blog)
+12. [[AINews] Situational Awareness: 2 years in to "The Decade Ahead"](https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/) (Latent Space)
+13. [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/) (Latent Space)
+14. [How Canva Competes in the AI Era: Models, Evals & MCP](https://latent.space/p/canva/) (Latent Space)
+15. [Context is the new schema: Why shared meaning is an engineering problem now.](https://thenewstack.io/context-is-new-schema/) (The New Stack)
+16. [AI can find open-source vulnerabilities. Fixing them is another matter.](https://thenewstack.io/broadcom-ai-vulnerability-remediation/) (The New Stack)
+17. [Deployment throughput shows where AI coding gains stall](https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/) (The New Stack)
+18. [My team kept hiring for a year. We didn’t hire a single junior engineer.](https://thenewstack.io/ai-agents-junior-engineers/) (The New Stack)
+19. [Runpod can now manage the GPUs you already own](https://thenewstack.io/runpod-hybrid-cloud-gpus/) (The New Stack)
+20. [Anthropic says Claude can get stuck following rules it made up](https://thenewstack.io/claude-sabotage-ml-research/) (The New Stack)
+21. [AWS once again tries to make its Amplify app platform a thing](https://thenewstack.io/aws-amplify-coding-agents/) (The New Stack)
+22. [AWS’s Kiro Crew goes multiplayer with shared AI agent crews](https://thenewstack.io/aws-kiro-crew-shared-teams/) (The New Stack)
+23. [AWS says its new tool finds the bugs the best AI models miss](https://thenewstack.io/aws-c2-automated-reasoning/) (The New Stack)
+24. [Google overtook Anthropic in OpenRouter spend — for just one day](https://thenewstack.io/google-overtakes-anthropic-openrouter/) (The New Stack)
+25. [Anthropic found 18,000 security holes in its own systems](https://thenewstack.io/anthropic-claude-dependency-security/) (The New Stack)
+26. [“Our costs keep going up”: JetBrains hikes IDE prices again, by up to 38% in 16 months](https://thenewstack.io/jetbrains-ide-subscription-price-hikes/) (The New Stack)
+27. [The bill for agentic AI: Why agent-ready schemas are a cost strategy](https://thenewstack.io/agent-ready-schemas-cost-strategy/) (The New Stack)
+28. [The five checks that show what your AI agent carries into its next session](https://thenewstack.io/five-ai-agent-memory-checks/) (The New Stack)
+29. [Your SBOM lists the crypto library. Where does your app actually use RSA?](https://thenewstack.io/cbom-post-quantum-cryptography/) (The New Stack)
+30. [GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens](https://thenewstack.io/glm54-vs-sonnet55-coding/) (The New Stack)
+31. [My recent talks on the state of post-training & open models](https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post) (Interconnects (Nathan Lambert))
+32. [An Introduction to Probabilistic Programming (2021)](https://arxiv.org/abs/1809.10756) (Lobsters — AI tag)
+33. [The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents](https://arxiv.org/html/2605.10754) (Lobsters — AI tag)
+34. [Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study](https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+35. [Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes](https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+36. [DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning](https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+37. [Microsoft Foundry Adds an Optimization Loop for Production Agents](https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+38. [Introducing Self-healing workflows](https://blog.n8n.io/introducing-self-healing-workflows/) (n8n Blog)
+39. [How we sped up product research 4x with our own n8n agent](https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/) (n8n Blog)
+
+
+---
+
+
+## 📅 Digest for 2026-11-29
+
+## Digest fallback for 2026-11-29
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) (Simon Willison's Weblog)
+2. [[AINews] Inside the exploding Coding Data Market](https://latent.space/p/ainews-inside-the-exploding-coding-data-market/) (Latent Space)
+3. [Inside the AI Training Data Market — Gabe Greenberg, G2i](https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/) (Latent Space)
+4. [CloudBolt wants to show which Kubernetes pods run up the GPU bill](https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/) (The New Stack)
+5. [CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?](https://thenewstack.io/cisa-kev-vulnerability-exposure/) (The New Stack)
+6. [Shadow AI is not just a tech problem; it’s a people problem, too](https://thenewstack.io/shadow-ai-employee-retention/) (The New Stack)
+7. [Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.](https://thenewstack.io/karpathy-claude-code-map/) (The New Stack)
+8. [AWS Nitro Sandboxes give AI agents a place to run](https://thenewstack.io/aws-nitro-sandboxes-agents/) (The New Stack)
+9. [Houston, we have a networking problem: Why NTT thinks space computing is the final frontier](https://thenewstack.io/ntt-space-computing-networking/) (The New Stack)
+10. [Vercel’s CEO thinks the next big AI speedup won’t come from smarter models](https://thenewstack.io/vercel-workflow-sdk-harness/) (The New Stack)
+11. [A year from now, VMware wants AI troubleshooting your private cloud](https://thenewstack.io/vmware-private-cloud-kubernetes/) (The New Stack)
+12. [Same coding model, 10x the token speed. How did Cognition do it?](https://thenewstack.io/cognition-swe21-coding-model/) (The New Stack)
+13. [Google Enhances its Open-Source MaxText Training Framework for Long-Context Training](https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+14. [Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy](https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+15. [Azure AI Gateway Reaches General Availability as a Standalone Service](https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+16. [Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight](https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+17. [Self-Host Weekly (27 November 2026)](https://selfh.st/weekly/2026-11-27/) (Self-Host Weekly (selfh.st))
+18. [How Fault Tolerance Supports Reliable AI Workflows](https://blog.n8n.io/fault-tolerance/) (n8n Blog)
+19. [Architectural Patterns for Deterministic AI Pipelines](https://blog.n8n.io/deterministic-ai/) (n8n Blog)
+
+
+---
+
+
+## 📅 Digest for 2026-11-27
+
+## Digest fallback for 2026-11-27
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench) (Hugging Face Blog)
+2. [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin) (Hugging Face Blog)
+3. [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms) (Hugging Face Blog)
+4. [Where scientists draw the line on AI agents](https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents) (Hugging Face Blog)
+5. [An Indic Voice Agent with CUGA](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga) (Hugging Face Blog)
+6. [How Clay Builds GTM Agents — Jeff Barg, Head of AI](https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/) (Latent Space)
+7. [The Revolution vs The Renaissance — Thariq Shihipar, OpenAI](https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/) (Latent Space)
+8. [[AINews] Math Proofs Are Landing Faster Than We Can Read Them](https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/) (Latent Space)
+9. [Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill.](https://thenewstack.io/cloudflare-agent-search-endpoint/) (The New Stack)
+10. [AI wrote the code. Can your test data tell you if it works?](https://thenewstack.io/protecting-enterprise-ai-data/) (The New Stack)
+11. [A developer ran 50 agents at once. Then his Mac became the bottleneck.](https://thenewstack.io/ai-agents-remote-sandboxes/) (The New Stack)
+12. [Cognition’s new engineers aren’t even downloading code anymore — they build entirely through Devin](https://thenewstack.io/cognition-devin-automated-engineering/) (The New Stack)
+13. [Anthropic set more than 1,700 traps for Claude — what it found is both reassuring and unsettling](https://thenewstack.io/anthropic-siren-sandbox-escape/) (The New Stack)
+14. [OpenAI claims to have solved a 57-year-old math problem at the heart of AI computation](https://thenewstack.io/openai-matrix-multiplication-exponent/) (The New Stack)
+15. [JetBrains’ latest Mellum coding model uses 45% fewer tokens. It got there by not thinking.](https://thenewstack.io/jetbrains-mellum2-1-instruct-coding-model/) (The New Stack)
+16. [Curb impacts of AI on programming to maintain EU sovereignty](https://www.draketo.de/software/curb-ai-impact) (Lobsters — AI tag)
+17. [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) (Lobsters — AI tag)
+18. [The need for a formally verifiable mainstream programming language](https://blainehansen.me/post/mainstream-verifiable-language/) (Lobsters — AI tag)
+19. [Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window](https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+20. [Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell](https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+21. [Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance](https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+22. [DeepMind's Gemini Robotics 2.5 Aims to Make Robots Safer, More Dexterous, and Faster Learners](https://www.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+23. [DoorDash Scales Dispatch 10x While Maintaining 99.99% Peak Availability](https://www.infoq.com/news/2026/11/doordash-dispatch-redesign/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+24. [Vercel Launched Experimental Board to Coordinate Tasks across Humans and Coding Agents](https://www.infoq.com/news/2026/11/vercel-board-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+25. [AI Test Case Generation for Production QA Pipelines](https://blog.n8n.io/ai-test-case-generation/) (n8n Blog)
+
+
+---
+
+
 ## 📅 Digest for 2026-11-25
 
 # AI & Technology Daily Digest
