@@ -1,5 +1,42 @@
 # AI Daily Digest
 
+## 📅 Digest for 2026-12-05
+
+## Digest fallback for 2026-12-05
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) (OpenAI Blog)
+2. [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) (OpenAI Blog)
+3. [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) (Hugging Face Blog)
+4. [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) (Hugging Face Blog)
+5. [My wife made me build this](https://changelog.com/podcast/694) (The Changelog)
+6. [[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/) (Latent Space)
+7. [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/) (Latent Space)
+8. [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/) (Latent Space)
+9. [[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/) (Latent Space)
+10. [Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) (Latent Space)
+11. [What keeps CTOs up at night? An AI agent’s next move.](https://thenewstack.io/kubernetes-ai-agent-approvals/) (The New Stack)
+12. [Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect](https://thenewstack.io/rex-terminal-coding-agents/) (The New Stack)
+13. [AI-driven development: How resilience and speed go hand-in-hand](https://thenewstack.io/ai-development-speed-resilience/) (The New Stack)
+14. [Harvard studied 445 million work events. AI sped up coding, but not shipping.](https://thenewstack.io/ai-coding-delivery-gap/) (The New Stack)
+15. [Claude Code will now summarize your session at 400K tokens instead of 1M](https://thenewstack.io/claude-code-400k-autocompact/) (The New Stack)
+16. [Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens](https://thenewstack.io/alibaba-qwen4-open-weights/) (The New Stack)
+17. [Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase.](https://thenewstack.io/gemini-live-voice-coding/) (The New Stack)
+18. [AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder](https://thenewstack.io/aws-strands-stash-context/) (The New Stack)
+19. [CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development](https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+20. [AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents](https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+21. [Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ](https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+22. [Self-Host Weekly (4 December 2026)](https://selfh.st/weekly/2026-12-04/) (Self-Host Weekly (selfh.st))
+23. [Self-Hosting Wrapped: Year-in-Review Tools](https://selfh.st/post/wrapped-year-in-review/) (Self-Host Weekly (selfh.st))
+
+
+---
+
+
 ## 📅 Digest for 2026-12-04
 
 ## Digest fallback for 2026-12-04
