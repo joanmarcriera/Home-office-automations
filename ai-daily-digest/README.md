@@ -1,5 +1,100 @@
 # AI Daily Digest
 
+## 📅 Digest for 2026-12-05
+
+## Digest fallback for 2026-12-05
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) (OpenAI Blog)
+2. [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) (OpenAI Blog)
+3. [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) (Hugging Face Blog)
+4. [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) (Hugging Face Blog)
+5. [My wife made me build this](https://changelog.com/podcast/694) (The Changelog)
+6. [[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/) (Latent Space)
+7. [Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly](https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/) (Latent Space)
+8. [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/) (Latent Space)
+9. [[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!](https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/) (Latent Space)
+10. [Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) (Latent Space)
+11. [What keeps CTOs up at night? An AI agent’s next move.](https://thenewstack.io/kubernetes-ai-agent-approvals/) (The New Stack)
+12. [Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect](https://thenewstack.io/rex-terminal-coding-agents/) (The New Stack)
+13. [AI-driven development: How resilience and speed go hand-in-hand](https://thenewstack.io/ai-development-speed-resilience/) (The New Stack)
+14. [Harvard studied 445 million work events. AI sped up coding, but not shipping.](https://thenewstack.io/ai-coding-delivery-gap/) (The New Stack)
+15. [Claude Code will now summarize your session at 400K tokens instead of 1M](https://thenewstack.io/claude-code-400k-autocompact/) (The New Stack)
+16. [Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens](https://thenewstack.io/alibaba-qwen4-open-weights/) (The New Stack)
+17. [Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase.](https://thenewstack.io/gemini-live-voice-coding/) (The New Stack)
+18. [AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder](https://thenewstack.io/aws-strands-stash-context/) (The New Stack)
+19. [CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development](https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+20. [AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents](https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+21. [Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ](https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+22. [Self-Host Weekly (4 December 2026)](https://selfh.st/weekly/2026-12-04/) (Self-Host Weekly (selfh.st))
+23. [Self-Hosting Wrapped: Year-in-Review Tools](https://selfh.st/post/wrapped-year-in-review/) (Self-Host Weekly (selfh.st))
+
+
+---
+
+
+## 📅 Digest for 2026-12-04
+
+## Digest fallback for 2026-12-04
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [How we measure alignment](https://openai.com/index/how-we-measure-alignment) (OpenAI Blog)
+2. [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) (OpenAI Blog)
+3. [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) (OpenAI Blog)
+4. [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) (OpenAI Blog)
+5. [How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest) (OpenAI Blog)
+6. [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography) (OpenAI Blog)
+7. [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) (Google AI Blog)
+8. [The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/) (Google AI Blog)
+9. [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/) (Google AI Blog)
+10. [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) (Hugging Face Blog)
+11. [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) (Hugging Face Blog)
+12. [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) (Hugging Face Blog)
+13. [[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/) (Latent Space)
+14. [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/) (Latent Space)
+15. [OpenAI tested six AI models for safety — every one performed better in production](https://thenewstack.io/openai-safety-eval-awareness/) (The New Stack)
+16. [Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key](https://thenewstack.io/vercel-mcp-inference-tools/) (The New Stack)
+17. [“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes](https://thenewstack.io/eks-kubernetes-ai-agents/) (The New Stack)
+18. [Nvidia’s next Nemotron models are built for coding agents that never clock out](https://thenewstack.io/nvidia-nemotron-4-models/) (The New Stack)
+19. [ScyllaDB on where AI agent workloads break databases](https://thenewstack.io/ai-database-breaking-points/) (The New Stack)
+20. [What it takes to make a platform agent-ready, according to Webflow’s CTO](https://thenewstack.io/webflow-agent-code-review/) (The New Stack)
+21. [What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model](https://thenewstack.io/can-you-trust-an-ai-model/) (The New Stack)
+22. [Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect](https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5/) (The New Stack)
+23. [“This is a nothingburger”: OpenAI and SpaceX end 3-month standoff, but Grok Build subscribers will pay extra for GPT models](https://thenewstack.io/openai-spacex-grok-build/) (The New Stack)
+24. [4 million tokens for 40 cents — the economics of RAG just changed](https://thenewstack.io/subquadratic-savant-context-window/) (The New Stack)
+25. [The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation](https://thenewstack.io/cncf-tech-radar-2026/) (The New Stack)
+26. [Cloudflare’s open source shopping spree has netted Astro, VoidZero, and Deno. Now it’s going for secrets management.](https://thenewstack.io/cloudflare-acquires-varlock-secrets/) (The New Stack)
+27. [What EDB and Altinity want to make boring about AI databases](https://thenewstack.io/edb-altinity-postgres-clickhouse-kubecon/) (The New Stack)
+28. [OpenAI just turned on dots by default in ChatGPT Enterprise. Here’s what they can access.](https://thenewstack.io/openai-dots-plus-enterprise/) (The New Stack)
+29. [Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage](https://thenewstack.io/claude-aws-on-prem/) (The New Stack)
+30. [Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions](https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model) (Interconnects (Nathan Lambert))
+31. [The Riemann Hypothesis for humans](https://arxiv.org/html/2612.03144v1) (Lobsters — AI tag)
+32. [Ephyra: A new agentic property-based testing library to find the bugs you missed](https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/) (Lobsters — AI tag)
+33. [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/) (Lobsters — AI tag)
+34. [DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines](https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+35. [Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own](https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+36. [Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent](https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+37. [AWS Context Goes Generally Available with Free Shared Graphs for Business Agents](https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+38. [Presentation: Refreshing Stale Code Intelligence](https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+39. [Cloudflare Open-Sources its Kitesurf Browser Engine for AI Agents](https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+40. [LLM Evaluation: What To Measure, How To Score, and When To Automate](https://blog.n8n.io/llm-evaluation/) (n8n Blog)
+41. [Infrastructure Automation: Workflows for DevOps and IT Teams](https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams/) (n8n Blog)
+42. [AI Agent Lifecycle Management for Production Workflows](https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows/) (n8n Blog)
+43. [Skills over MCP support in n8n](https://blog.n8n.io/skills-over-mcp-support-in-n8n/) (n8n Blog)
+44. [n8n v3 is here - what you need to know](https://blog.n8n.io/n8n-v3-is-here/) (n8n Blog)
+
+
+---
+
+
 ## 📅 Digest for 2026-12-01
 
 ## Digest fallback for 2026-12-01
