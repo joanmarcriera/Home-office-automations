@@ -556,9 +556,9 @@
       "score": 1.0
     },
     "huggingface.co": {
-      "discovered": 34,
+      "discovered": 36,
       "integrated": 34,
-      "score": 1.0
+      "score": 0.94
     },
     "hydra.rightsify.com": {
       "discovered": 1,
@@ -576,9 +576,9 @@
       "score": 1.0
     },
     "infoq.com": {
-      "discovered": 27,
+      "discovered": 29,
       "integrated": 27,
-      "score": 1.0
+      "score": 0.93
     },
     "jan.ai": {
       "discovered": 1,
@@ -671,9 +671,9 @@
       "score": 1.0
     },
     "latent.space": {
-      "discovered": 9,
+      "discovered": 10,
       "integrated": 9,
-      "score": 1.0
+      "score": 0.9
     },
     "learn.microsoft.com": {
       "discovered": 3,
@@ -1276,9 +1276,9 @@
       "score": 1.0
     },
     "thenewstack.io": {
-      "discovered": 62,
+      "discovered": 63,
       "integrated": 62,
-      "score": 1.0
+      "score": 0.98
     },
     "todoist.com": {
       "discovered": 1,
@@ -1411,5 +1411,5 @@
       "score": 1.0
     }
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-07"
 }
