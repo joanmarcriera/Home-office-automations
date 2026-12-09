@@ -1,5 +1,66 @@
 # AI Daily Digest
 
+## 📅 Digest for 2026-12-09
+
+## Digest fallback for 2026-12-09
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) (OpenAI Blog)
+2. [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) (OpenAI Blog)
+3. [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) (OpenAI Blog)
+4. [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) (Google AI Blog)
+5. [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/) (Google AI Blog)
+6. [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) (Google AI Blog)
+7. [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) (Hugging Face Blog)
+8. [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) (Hugging Face Blog)
+9. [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/) (Simon Willison's Weblog)
+10. [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/) (Simon Willison's Weblog)
+11. [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/apify/) (Latent Space)
+12. [How Web Time Travel Helps Post-Train Models in Forecasting](https://latent.space/p/time-travel/) (Latent Space)
+13. [[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/) (Latent Space)
+14. [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](https://latent.space/p/multiply/) (Latent Space)
+15. [Anthropic wants to kill shared API keys — and give AI agents their own identities](https://thenewstack.io/anthropic-agent-identity-wag/) (The New Stack)
+16. [This $3 billion AI startup scaled to 200 employees without a single product manager](https://thenewstack.io/serval-no-product-managers/) (The New Stack)
+17. [How InfluxDB takes physical AI to the cloud — and into the future](https://thenewstack.io/influxdata-ceo-evan-kaplan-interview/) (The New Stack)
+18. [Vercel CTO: The container is dying](https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves/) (The New Stack)
+19. [Ringleader helps you safely wrangle your AI agents from your smartphone](https://thenewstack.io/ringleader-ai-agent-workstations/) (The New Stack)
+20. [Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs](https://thenewstack.io/google-axion-cpu-agents/) (The New Stack)
+21. [Meta’s cheapest AI model just got 30% cheaper](https://thenewstack.io/muse-ember-price-cut/) (The New Stack)
+22. [Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests](https://thenewstack.io/anthropic-claude-harness-audit/) (The New Stack)
+23. [Google triples Gemini Decisions API rate limits](https://thenewstack.io/gemini-decisions-limit-triples/) (The New Stack)
+24. [From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads](https://thenewstack.io/influxdb-3-cloud-azure/) (The New Stack)
+25. [AI coding agents are forcing us to automate verification](https://thenewstack.io/automate-ai-agent-verification/) (The New Stack)
+26. [Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta’s handing it to the Linux Foundation.](https://thenewstack.io/meta-velox-linux-foundation/) (The New Stack)
+27. [Devin is no longer just a coding agent — now it hacks software, too](https://thenewstack.io/cognition-devin-red-teaming/) (The New Stack)
+28. [Your AI search pilot worked. Elastic asks what it will cost to keep it running.](https://thenewstack.io/ai-search-production-costs/) (The New Stack)
+29. [Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits](https://thenewstack.io/amodei-frontier-ai-legislation/) (The New Stack)
+30. [Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/) (Google DeepMind Blog)
+31. [RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) (Interconnects (Nathan Lambert))
+32. [Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) (Lobsters — AI tag)
+33. [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html) (Lobsters — AI tag)
+34. [Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching](https://ncase.me/alexnot-paper/AlexNot2026.pdf) (Lobsters — AI tag)
+35. [How Uber Tests Whether Agent Skills Improve Results](https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+36. [Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text](https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+37. [Google DeepMind Open-Sources CellGemma for Predicting Cell Responses](https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+38. [Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model](https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+39. [OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast](https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+40. [Article Series: Engineering on Shifting Ground: Building Dependable AI Systems](https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+41. [Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests](https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+42. [Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints](https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+43. [OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate](https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+44. [10 Essential Nodes for Automating the Physical World](https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/) (n8n Blog)
+45. [What 1.7million builders taught us about automation at work in 2026](https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/) (n8n Blog)
+46. [Easy today, costly tomorrow. The risk in how you’re using AI agents.](https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/) (n8n Blog)
+47. [Skill Sync in n8n](https://blog.n8n.io/skill-sync-in-n8n/) (n8n Blog)
+
+
+---
+
+
 ## 📅 Digest for 2026-12-07
 
 ## Digest fallback for 2026-12-07
