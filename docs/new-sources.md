@@ -6,6 +6,7 @@ This index tracks daily source-ingestion files. Each day gets a dedicated log fi
 
 | Date | Log File | New | Integrated | Notes |
 | :--- | :--- | :---: | :---: | :--- |
+| 2026-12-11 | [2026-12-11](/new-sources/2026-12-11/) | 0 | 0 | Bridge auto-discovery |
 | 2026-12-09 | [2026-12-09](/new-sources/2026-12-09/) | 0 | 0 | Bridge auto-discovery |
 | 2026-12-05 | [2026-12-05](/new-sources/2026-12-05/) | 0 | 0 | Bridge auto-discovery |
 | 2026-11-09 | [2026-11-09](/new-sources/2026-11-09/) | 1 | 0 | Logged missing tools referenced in Related sections |
