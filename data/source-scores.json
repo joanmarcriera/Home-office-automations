@@ -141,9 +141,9 @@
       "score": 1.0
     },
     "blog.google": {
-      "discovered": 8,
+      "discovered": 9,
       "integrated": 8,
-      "score": 1.0
+      "score": 0.89
     },
     "blog.n8n.io": {
       "discovered": 1,
@@ -251,9 +251,9 @@
       "score": 1.0
     },
     "deepmind.google": {
-      "discovered": 7,
+      "discovered": 8,
       "integrated": 7,
-      "score": 1.0
+      "score": 0.88
     },
     "deepseek.com": {
       "discovered": 3,
@@ -556,9 +556,9 @@
       "score": 1.0
     },
     "huggingface.co": {
-      "discovered": 36,
+      "discovered": 38,
       "integrated": 34,
-      "score": 0.94
+      "score": 0.89
     },
     "hydra.rightsify.com": {
       "discovered": 1,
@@ -576,9 +576,9 @@
       "score": 1.0
     },
     "infoq.com": {
-      "discovered": 29,
+      "discovered": 35,
       "integrated": 27,
-      "score": 0.93
+      "score": 0.77
     },
     "jan.ai": {
       "discovered": 1,
@@ -671,9 +671,9 @@
       "score": 1.0
     },
     "latent.space": {
-      "discovered": 10,
+      "discovered": 11,
       "integrated": 9,
-      "score": 0.9
+      "score": 0.82
     },
     "learn.microsoft.com": {
       "discovered": 3,
@@ -1161,9 +1161,9 @@
       "score": 1.0
     },
     "simonwillison.net": {
-      "discovered": 3,
+      "discovered": 4,
       "integrated": 3,
-      "score": 1.0
+      "score": 0.75
     },
     "skaffold.dev": {
       "discovered": 3,
@@ -1276,9 +1276,9 @@
       "score": 1.0
     },
     "thenewstack.io": {
-      "discovered": 63,
+      "discovered": 65,
       "integrated": 62,
-      "score": 0.98
+      "score": 0.95
     },
     "todoist.com": {
       "discovered": 1,
@@ -1411,5 +1411,5 @@
       "score": 1.0
     }
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-13"
 }
