@@ -1,5 +1,75 @@
 # AI Daily Digest
 
+## 📅 Digest for 2026-12-15
+
+## Digest fallback for 2026-12-15
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [The judgement bubble](https://openai.com/index/the-judgement-bubble) (OpenAI Blog)
+2. [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) (OpenAI Blog)
+3. [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) (OpenAI Blog)
+4. [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) (OpenAI Blog)
+5. [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) (OpenAI Blog)
+6. [Meet Skydive](https://openai.com/index/meet-skydive) (OpenAI Blog)
+7. [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding) (OpenAI Blog)
+8. [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) (OpenAI Blog)
+9. [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api) (OpenAI Blog)
+10. [At CodeRabbit, a designer turns ideas into software with Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex) (OpenAI Blog)
+11. [How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex) (OpenAI Blog)
+12. [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) (Google AI Blog)
+13. [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) (Google AI Blog)
+14. [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) (Google AI Blog)
+15. [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/) (Google AI Blog)
+16. [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) (Hugging Face Blog)
+17. [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) (Hugging Face Blog)
+18. [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) (Hugging Face Blog)
+19. [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs) (Hugging Face Blog)
+20. [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) (Hugging Face Blog)
+21. [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) (Simon Willison's Weblog)
+22. [[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) (Latent Space)
+23. [GitHub cooks up Noodles, a shared workspace for developers and their coding agents](https://thenewstack.io/github-noodles-coding-agents/) (The New Stack)
+24. [Groundcover wants to make debugging production issues a multiplayer experience](https://thenewstack.io/groundcover-ai-agents-observability/) (The New Stack)
+25. [Factory’s mobile app has no human owner — a fleet of AI agents runs it instead](https://thenewstack.io/factory-workstreams-coding-agents/) (The New Stack)
+26. [Why open AI matters](https://thenewstack.io/why-open-ai-matters/) (The New Stack)
+27. [The stitched-together AI search pilot is dead. Here’s what comes next.](https://thenewstack.io/elasticsearch-hybrid-vector-search/) (The New Stack)
+28. [Why Checkmarx says the most severe vulnerability may not be the first to fix](https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/) (The New Stack)
+29. [Nvidia’s new Nemotron decision model gives AI agents two modes to choose from](https://thenewstack.io/nvidia-nemotron-decision-model/) (The New Stack)
+30. [Ops agents have arrived. The operating model hasn’t.](https://thenewstack.io/multicloud-ai-ops-agents/) (The New Stack)
+31. [“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets](https://thenewstack.io/cognition-devin-outcomes-budgets/) (The New Stack)
+32. [How much are you paying your agents to relearn your logs?](https://thenewstack.io/agent-log-template-mining/) (The New Stack)
+33. [Fewer bugs per change, more incidents: the math of agentic development](https://thenewstack.io/agentic-development-incident-math/) (The New Stack)
+34. [200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB](https://thenewstack.io/tiket-postgres-scylladb-migration/) (The New Stack)
+35. [AI coding agents keep hammering live APIs; LocalStack has a local fix](https://thenewstack.io/localstack-saas-application-emulators/) (The New Stack)
+36. [“It’s never just SAP”: what SAP’s own executives really think about AI agent context](https://thenewstack.io/sap-agents-business-context/) (The New Stack)
+37. [Your company automated file transfers, so why are you still bothering someone on vacation?](https://thenewstack.io/ai-file-transfer-troubleshooting/) (The New Stack)
+38. [Why Wispr taught its AI the difference between “Carrie” and “carry”](https://thenewstack.io/wispr-canto-speech-recognition/) (The New Stack)
+39. [OpenCode wants to stop AI coding agents from rewriting the same code over and over](https://thenewstack.io/opencode-persistent-javascript-repl/) (The New Stack)
+40. [Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost](https://thenewstack.io/muse-ember-claude-haiku/) (The New Stack)
+41. [DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark](https://thenewstack.io/deepseek-flash-parallel-calls/) (The New Stack)
+42. [“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex](https://thenewstack.io/microsoft-freehand-agent-harness/) (The New Stack)
+43. [How Webflow built a multi-agent system in Source](https://thenewstack.io/webflow-multi-agent-system/) (The New Stack)
+44. [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) (Google DeepMind Blog)
+45. [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) (Google DeepMind Blog)
+46. [Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) (Interconnects (Nathan Lambert))
+47. [Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek) (Interconnects (Nathan Lambert))
+48. [horb of the mivvel](https://dn42.burble.com/additional/horb/) (Lobsters — AI tag)
+49. [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/) (Lobsters — AI tag)
+50. [AWS Previews Aurora PostgreSQL Integration with S3 Tables](https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+51. [AWS Open-Sources Tokenomics Framework to Control AI Agent Costs](https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+52. [Differences between Ethics and Regulation in AI Development](https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+53. [Workflows in your skills](https://blog.n8n.io/workflows-in-your-skills/) (n8n Blog)
+54. [Introducing SCIM provisioning: n8n access that follows your identity provider](https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/) (n8n Blog)
+55. [Production AI Playbook: Extending AI Agent capabilities in workflows](https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/) (n8n Blog)
+56. [New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps](https://blog.n8n.io/agent-channels/) (n8n Blog)
+
+
+---
+
+
 ## 📅 Digest for 2026-12-13
 
 ## Digest fallback for 2026-12-13
