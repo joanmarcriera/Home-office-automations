@@ -1,5 +1,72 @@
 # AI Daily Digest
 
+## 📅 Digest for 2026-12-19
+
+## Digest fallback for 2026-12-19
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) (OpenAI Blog)
+2. [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) (OpenAI Blog)
+3. [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) (OpenAI Blog)
+4. [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) (OpenAI Blog)
+5. [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) (OpenAI Blog)
+6. [Market beyond your means](https://openai.com/index/market-beyond-your-means) (OpenAI Blog)
+7. [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) (OpenAI Blog)
+8. [Global post-election report](https://openai.com/index/global-post-election-report) (OpenAI Blog)
+9. [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) (Google AI Blog)
+10. [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) (Google AI Blog)
+11. [Try the new Google Finance app on iOS for real-time market data and instant insights.](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/) (Google AI Blog)
+12. [What artists taught us about creative tools in 2026](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/) (Google AI Blog)
+13. [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) (Hugging Face Blog)
+14. [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) (Hugging Face Blog)
+15. [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) (Hugging Face Blog)
+16. [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) (Hugging Face Blog)
+17. [Cooking for other cooks](https://changelog.com/podcast/696) (The Changelog)
+18. [The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology](https://latent.space/p/databricks-unity-ontology/) (Latent Space)
+19. [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](https://latent.space/p/atlassian/) (Latent Space)
+20. [[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads](https://latent.space/p/ainews-claude-conjectures/) (Latent Space)
+21. [Top 5 AI Software Development Trends of 2026](https://latent.space/p/top-5-ai-dev-trends-2026/) (Latent Space)
+22. [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents/) (Latent Space)
+23. [[AINews] Gemini Titanium: frontier blue/red team cybersecurity](https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/) (Latent Space)
+24. [Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac](https://thenewstack.io/meta-muse-glimmer-1-5-local/) (The New Stack)
+25. [Why JetBrains is betting on a future beyond the IDE](https://thenewstack.io/jetbrains-ai-technical-debt/) (The New Stack)
+26. [OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway](https://thenewstack.io/openai-gpt-live-video/) (The New Stack)
+27. [How to choose the best coding LLM for your team](https://thenewstack.io/choose-best-coding-llm/) (The New Stack)
+28. [ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI](https://thenewstack.io/chatgpt-intelligent-ui-compiler/) (The New Stack)
+29. [Tokens, trust and ROI: Business lessons from 11 tech leaders on AI](https://thenewstack.io/tokens-trust-roi-ai/) (The New Stack)
+30. [Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens](https://thenewstack.io/google-gemini-helium-model/) (The New Stack)
+31. [DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost](https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/) (The New Stack)
+32. [How Aiven’s heaviest AI users cut their spending by 80%](https://thenewstack.io/aiven-ai-token-costs-open-weight-models/) (The New Stack)
+33. [Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark](https://thenewstack.io/perplexity-engineering-coding-agent/) (The New Stack)
+34. [Cost observability is the missing link between your AI pipeline and your CFO](https://thenewstack.io/ai-cost-observability-cfo/) (The New Stack)
+35. [GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost](https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/) (The New Stack)
+36. [OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster](https://thenewstack.io/opencode-rust-desktop-rewrite/) (The New Stack)
+37. [How enterprises can close the data compliance gap in the age of AI](https://thenewstack.io/data-masking-compliance-exceptions/) (The New Stack)
+38. [Claude and Gemini worked better together — Letta’s agent swarm shows why](https://thenewstack.io/letta-multi-model-swarm/) (The New Stack)
+39. [Hydrolix wants to give AI security agents a longer, searchable memory](https://thenewstack.io/hydrolix-searchable-security-data/) (The New Stack)
+40. [Meta makes the voice model that powers Muse available to developers](https://thenewstack.io/meta-muse-realtime-voice/) (The New Stack)
+41. [Why Elastic gives its AI a self-learning map before it investigates an alert](https://thenewstack.io/elastic-ai-sre-alerts/) (The New Stack)
+42. [When you can see everything, why is an outage so hard to explain?](https://thenewstack.io/elastic-metrics-cloud-outages/) (The New Stack)
+43. [What Was AlphaFold?](https://blog.cappnc.org/blog/alphafold-part-two/) (Lobsters — AI tag)
+44. [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) (Lobsters — AI tag)
+45. [A Cascaded Approach to Duplex Problems](https://avartha.ai/blog/cascaded-approach-to-duplex/) (Lobsters — AI tag)
+46. [What are the Countermeasures?](https://www.massicotte.org/blog/countermeasures/) (Lobsters — AI tag)
+47. [QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production](https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+48. [GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle](https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+49. [Human Advantages of Technology Teams in the Age of AI](https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+50. [Self-Host Weekly (18 December 2026)](https://selfh.st/weekly/2026-12-18/) (Self-Host Weekly (selfh.st))
+51. [New in n8n Agents: Guardrails](https://blog.n8n.io/new-in-n8n-agents-guardrails/) (n8n Blog)
+52. [In 2026, partners chose n8n as the AI orchestration layer](https://blog.n8n.io/partner-ecosystem-2026/) (n8n Blog)
+53. [How we built an AI SDR that aligns with our company values](https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/) (n8n Blog)
+
+
+---
+
+
 ## 📅 Digest for 2026-12-17
 
 ## Digest fallback for 2026-12-17
