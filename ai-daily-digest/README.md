@@ -1,5 +1,122 @@
 # AI Daily Digest
 
+## 📅 Digest for 2026-12-25
+
+## Digest fallback for 2026-12-25
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [The Death of Human Code Review? — Greptile CEO Daksh Gupta](https://latent.space/p/greptile/) (Latent Space)
+2. [[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines](https://latent.space/p/ainews-agent-oversight/) (Latent Space)
+3. [OpenAI Best Practices for Persistent Mode, Skydive and Dots](https://latent.space/p/openai-agentic-modes/) (Latent Space)
+4. [[AINews] The $100M market for your company's data](https://latent.space/p/ainews-openhands-micro1/) (Latent Space)
+5. [Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it](https://thenewstack.io/letta-frontiermemory-kimi-benchmark/) (The New Stack)
+6. [A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air](https://thenewstack.io/fermion-neutrino-2-local/) (The New Stack)
+7. [Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch](https://thenewstack.io/rust-beats-cuda-gpus/) (The New Stack)
+8. [Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test](https://thenewstack.io/metr-anthropic-agent-monitoring/) (The New Stack)
+9. [Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it](https://thenewstack.io/claude-opus-5-6-tested/) (The New Stack)
+10. [Agentic AI resilience requires more than automating SRE firefighting](https://thenewstack.io/agentic-ai-sre-resilience/) (The New Stack)
+11. [Hyrum’s law: When AI coding choices become dependencies](https://thenewstack.io/inferred-behavior-ai-authored-code/) (The New Stack)
+12. [Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage](https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+13. [OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio](https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+14. [HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action](https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+15. [QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org](https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+16. [Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship](https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+17. [12 Best Data Transformation Tools for Every Data Stack](https://blog.n8n.io/data-transformation-tools/) (n8n Blog)
+18. [MuleSoft Alternatives: 6 Platforms To Evaluate](https://blog.n8n.io/mulesoft-alternatives/) (n8n Blog)
+19. [Event Streaming vs. Webhooks: Which Fits Your Architecture?](https://blog.n8n.io/event-streaming-vs-webhooks/) (n8n Blog)
+20. [How Event-Driven Workflow Automation Works in Production](https://blog.n8n.io/event-driven-workflow-automation/) (n8n Blog)
+21. [Integration Testing: Types, Strategies, and Examples](https://blog.n8n.io/integration-testing/) (n8n Blog)
+
+
+---
+
+
+## 📅 Digest for 2026-12-23
+
+## Digest fallback for 2026-12-23
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) (OpenAI Blog)
+2. [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update) (OpenAI Blog)
+3. [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) (OpenAI Blog)
+4. [Introducing OpenAI Voyager](https://openai.com/index/voyager) (OpenAI Blog)
+5. [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) (Google AI Blog)
+6. [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) (Hugging Face Blog)
+7. [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) (Hugging Face Blog)
+8. [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) (Simon Willison's Weblog)
+9. [[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy](https://latent.space/p/ainews-claude-opus-sonnet-5-6/) (Latent Space)
+10. [How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) (Latent Space)
+11. [How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed](https://latent.space/p/yc-ai/) (Latent Space)
+12. [Google monitored 30 million AI coding agent actions — here’s what it caught](https://thenewstack.io/deepmind-security-oversight-agent/) (The New Stack)
+13. [Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through](https://thenewstack.io/replit-billing-agent-swarms/) (The New Stack)
+14. [Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027](https://thenewstack.io/claude-code-antigravity-codex-open-source/) (The New Stack)
+15. [What I expect from enterprise AI in 2027](https://thenewstack.io/enterprise-ai-shifts-2027/) (The New Stack)
+16. [The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped](https://thenewstack.io/ai-agent-kill-switch/) (The New Stack)
+17. [Your AI agents don’t know about the hidden data debt of an acquisition](https://thenewstack.io/acquisition-data-debt-ai/) (The New Stack)
+18. [Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.](https://thenewstack.io/openrouter-canary-tokens-zdr/) (The New Stack)
+19. [OpenAI’s GPT-6.2 Cyber can now patch software without access to source code](https://thenewstack.io/gpt62-cyber-binary-scanning/) (The New Stack)
+20. [Deploying durable Kubernetes in the AI era](https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/) (The New Stack)
+21. [Malicious Qwen4 model on Hugging Face targets coding agents](https://thenewstack.io/qwen4-hugging-face-malware/) (The New Stack)
+22. [Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind](https://thenewstack.io/anthropic-opus-sonnet-5-6/) (The New Stack)
+23. [Anthropic’s Claude can now design 3D objects and simulate how they work](https://thenewstack.io/claude-3d-builds-cad/) (The New Stack)
+24. [Your traces look fine. Your context propagation is broken.](https://thenewstack.io/context-propagation-silent-failures/) (The New Stack)
+25. [Every major cloud now has an MCP server, and each one logs agent actions differently](https://thenewstack.io/mcp-server-security-checks/) (The New Stack)
+26. [JetBrains says the IDE is “going away.” Here’s what it’s building instead.](https://thenewstack.io/jetbrains-agentic-sdlc-announcement/) (The New Stack)
+27. [Scanning more won’t save security teams from the AI vulnerability surge](https://thenewstack.io/beyond-scanning-ai-vulnerabilities/) (The New Stack)
+28. [Store and query sensor data in Python without running a database](https://thenewstack.io/python-sensor-data-influxdb/) (The New Stack)
+29. [AI agents can write the query. They still don’t know what “revenue” means.](https://thenewstack.io/agentic-analytics-business-ontology/) (The New Stack)
+30. [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) (Google DeepMind Blog)
+31. [Is It Still Worth Learning to Code in the Age of AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) (Ahead of AI (Sebastian Raschka))
+32. [Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3) (Ahead of AI (Sebastian Raschka))
+33. [tufazip: Learning to Compress a Billion Bytes of Wikipedia](https://tufalabs.ai/research/tufazip/) (Lobsters — AI tag)
+34. [Proofs and Prompts](https://proofsandprompts.com/) (Lobsters — AI tag)
+35. [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf) (Lobsters — AI tag)
+36. [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) (Lobsters — AI tag)
+37. [Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage](https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+38. [Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating](https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+39. [API Pagination: Methods, Examples, and Best Practices](https://blog.n8n.io/api-pagination/) (n8n Blog)
+40. [Intelligence is not judgment](https://blog.n8n.io/intelligence-is-not-judgment/) (n8n Blog)
+
+
+---
+
+
+## 📅 Digest for 2026-12-21
+
+## Digest fallback for 2026-12-21
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](https://latent.space/p/ainews-gpt-live-1-2/) (Latent Space)
+2. [Developers hand agents a human’s credentials. Then the logs say the human did it.](https://thenewstack.io/ory-ai-agent-permissions/) (The New Stack)
+3. [Your AI agent finished the job. Why does it still have access?](https://thenewstack.io/1password-agents-standing-access/) (The New Stack)
+4. [Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone](https://thenewstack.io/bun-javascript-aot-compiler/) (The New Stack)
+5. [One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.](https://thenewstack.io/ai-code-review-rubric-2/) (The New Stack)
+6. [Your agent’s answer was wrong. Every dashboard showed green.](https://thenewstack.io/ai-agent-observability-decisions/) (The New Stack)
+7. [Anthropic built a programming language to verify AI-generated code — but there’s a catch](https://thenewstack.io/anthropic-rattle-verified-language/) (The New Stack)
+8. [Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) (Interconnects (Nathan Lambert))
+9. [Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4) (Ahead of AI (Sebastian Raschka))
+10. [Unexpected goal drift during use of an internal model outside its approved safety case](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (Lobsters — AI tag)
+11. [Is this a pigeon? (×300)](https://johnlian.net/posts/wingdex/) (Lobsters — AI tag)
+12. [La Faute à L'Algo](https://vimeo.com/showcase/10072326) (Lobsters — AI tag)
+13. [Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs](https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+14. [OpenAI at QCon AI NY 2026: How AI Reshapes Organizations](https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+
+
+---
+
+
 ## 📅 Digest for 2026-12-19
 
 ## Digest fallback for 2026-12-19
