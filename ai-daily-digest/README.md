@@ -1,5 +1,40 @@
 # AI Daily Digest
 
+## 📅 Digest for 2026-12-25
+
+## Digest fallback for 2026-12-25
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [The Death of Human Code Review? — Greptile CEO Daksh Gupta](https://latent.space/p/greptile/) (Latent Space)
+2. [[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines](https://latent.space/p/ainews-agent-oversight/) (Latent Space)
+3. [OpenAI Best Practices for Persistent Mode, Skydive and Dots](https://latent.space/p/openai-agentic-modes/) (Latent Space)
+4. [[AINews] The $100M market for your company's data](https://latent.space/p/ainews-openhands-micro1/) (Latent Space)
+5. [Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it](https://thenewstack.io/letta-frontiermemory-kimi-benchmark/) (The New Stack)
+6. [A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air](https://thenewstack.io/fermion-neutrino-2-local/) (The New Stack)
+7. [Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch](https://thenewstack.io/rust-beats-cuda-gpus/) (The New Stack)
+8. [Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test](https://thenewstack.io/metr-anthropic-agent-monitoring/) (The New Stack)
+9. [Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it](https://thenewstack.io/claude-opus-5-6-tested/) (The New Stack)
+10. [Agentic AI resilience requires more than automating SRE firefighting](https://thenewstack.io/agentic-ai-sre-resilience/) (The New Stack)
+11. [Hyrum’s law: When AI coding choices become dependencies](https://thenewstack.io/inferred-behavior-ai-authored-code/) (The New Stack)
+12. [Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage](https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+13. [OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio](https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+14. [HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action](https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+15. [QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org](https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+16. [Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship](https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+17. [12 Best Data Transformation Tools for Every Data Stack](https://blog.n8n.io/data-transformation-tools/) (n8n Blog)
+18. [MuleSoft Alternatives: 6 Platforms To Evaluate](https://blog.n8n.io/mulesoft-alternatives/) (n8n Blog)
+19. [Event Streaming vs. Webhooks: Which Fits Your Architecture?](https://blog.n8n.io/event-streaming-vs-webhooks/) (n8n Blog)
+20. [How Event-Driven Workflow Automation Works in Production](https://blog.n8n.io/event-driven-workflow-automation/) (n8n Blog)
+21. [Integration Testing: Types, Strategies, and Examples](https://blog.n8n.io/integration-testing/) (n8n Blog)
+
+
+---
+
+
 ## 📅 Digest for 2026-12-23
 
 ## Digest fallback for 2026-12-23
