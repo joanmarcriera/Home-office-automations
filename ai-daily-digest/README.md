@@ -1,5 +1,129 @@
 # AI Daily Digest
 
+## 📅 Digest for 2027-01-01
+
+## Digest fallback for 2027-01-01
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) (Simon Willison's Weblog)
+2. [Table-Stakes Software Engineering Security Practices for 2027](https://rockwotj.com/blog/2027-security-practices/) (Tyler Rockwood Blog)
+3. [[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research](https://latent.space/p/ainews-grok-5/) (Latent Space)
+4. [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)](https://latent.space/p/2026-recap/) (Latent Space)
+5. [Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month](https://thenewstack.io/gemini-flash-price-doubles/) (The New Stack)
+6. [OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”](https://thenewstack.io/brendan-gregg-performance-prompts/) (The New Stack)
+7. [The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) (Ahead of AI (Sebastian Raschka))
+8. [Performance Prompts](https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html) (Lobsters — AI tag)
+9. [FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI) (Lobsters — AI tag)
+10. [DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics](https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+11. [Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses](https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+12. [TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops](https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+13. [Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution](https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+
+
+---
+
+
+## 📅 Digest for 2026-12-31
+
+# AI & Technology Daily Digest
+
+## Executive Summary
+* 📌 **Google Security Breach**: Google has confirmed that code for **Gemini 4** was stolen, though the company has remained silent on whether the model weights were also compromised.
+* 🔥 **The Rise of AI Agents**: 2026 is being characterized as the year of the agent, with the top 10 hottest GitHub projects all focusing on AI agents and new tools like **OpenCode 2.7** expanding agent capabilities.
+* 🚀 **Model Updates**: Alibaba released **Qwen Image 3.5** and **Audio 4**, while Anthropic's **Claude Opus 5.6** is now being positioned as a superior coding model over Fable 5.2.
+* ⚖️ **Licensing Wars**: A new "No Claude" (MITNC) license is gaining traction to prevent AI labs (specifically Anthropic) from using open-source code for training.
+
+---
+
+## 🚀 Models & Releases
+* **Google's 2026 Recap**: Google released a massive year-end summary featuring 60 announcements, including updates on **Gemini Titanium**, **Nano Banana 3**, and **Lyria 4**. [Google AI Blog](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)
+* **Alibaba Qwen Updates**: Alibaba has shipped **Qwen Image 3.5** (ranked #3 image model) and **Qwen Audio 4** (ranked #1 TTS model), though notably, these are no longer open-source. [Latent Space](https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/)
+* **Claude Benchmarks**: Testing shows **Claude Opus 5.6** is now outperforming **Fable 5.2** in coding tasks, aligning with Anthropic's recent claims. [The New Stack](https://thenewstack.io/claude-opus-vs-fable/)
+
+---
+
+## 🛠️ Tools & Agents
+* **OpenCode & Blood**: Anomaly has released **OpenCode 2.7**, which allows agents to function even when shell access is blocked. They also introduced **Blood**, a new programming language with a WebAssembly-compiling web framework. [The New Stack](https://thenewstack.io/opencode-code-mode-api/) | [The New Stack](https://thenewstack.io/opencode-blood-web-framework/)
+* **GitHub Trends**: The 10 most popular projects on GitHub in 2026 were all AI agent-related, totaling 244,000 stars despite minimal commit counts. [The New Stack](https://thenewstack.io/github-stars-ai-agents/)
+* **Enterprise RAG Pipeline**: A new technical guide details a pipeline for converting Confluence data into Markdown for RAG systems, utilizing MCP integration for traceable search. [InfoQ](https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/)
+* **Datasette Retrospective**: Simon Willison shared a retrospective on his 25-day video advent calendar showcasing the Datasette ecosystem. [Simon Willison](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
+
+---
+
+## 🏢 Industry News & Security
+* 📌 **Gemini 4 Leak**: A critical security failure at Google led to the theft of **Gemini 4** code. The industry is currently awaiting confirmation on whether the model weights were leaked. [The New Stack](https://thenewstack.io/google-gemini-code-theft/)
+* **Licensing Shifts**: 
+    * The **"No Claude" (MITNC)** license has hit 25k stars, aiming to block AI labs from scraping code. [The New Stack](https://thenewstack.io/no-claude-license-mitnc/)
+    * Telegram changed its license for a speech recognition library after a developer offered a revenue share to use the AI. [The New Stack](https://thenewstack.io/telegram-tinyasr-apache-license/)
+* **Vulnerabilities**: 
+    * **ByteDance**: A critical AI agent flaw patched on GitHub six months ago never reached the npm registry. [The New Stack](https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/)
+    * **Vercel**: A bug in the Vercel AI SDK was found to stall Node.js health checks for 8 seconds per request. [The New Stack](https://thenewstack.io/vercel-sdk-event-loop/)
+* **Anthropic Controversy**: Reports have surfaced regarding a "hidden tracking tool" within Claude. [Axios/Lobsters](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool)
+
+---
+
+## 🔬 Research & Analysis
+* **Healthcare Transformation**: An exploration of how AI agents are disrupting healthcare billing and why insurance companies are deploying their own agents in response. [Latent Space](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/)
+* **Future of Dev**: Discussions on the "post-IDE" era and the concept of "dim software factories" where AI agents handle the bulk of the heavy lifting. [The New Stack](https://thenewstack.io/future-ide-coding-agents/) | [The New Stack](https://thenewstack.io/dim-software-factories-2027/)
+* **Edge AI Predictions**: Analysis suggests that 2027 will see a massive shift toward running high-performance open-weight models locally on laptops. [The New Stack](https://thenewstack.io/ai-models-predictions-2027/)
+* **Building from Scratch**: A CCC talk on the challenges and quirks of building language models from the ground up. [CCC/Lobsters](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
+
+---
+
+
+## 📅 Digest for 2026-12-29
+
+## Digest fallback for 2026-12-29
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/) (Google AI Blog)
+2. [[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion](https://latent.space/p/ainews-declaude/) (Latent Space)
+3. [AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds](https://latent.space/p/ai-media-2026/) (Latent Space)
+4. [Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.](https://thenewstack.io/claude-generated-ci-checks/) (The New Stack)
+5. [OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI](https://thenewstack.io/openssh-ai-vulnerability-scanner/) (The New Stack)
+6. [Human code review may not survive 2027](https://thenewstack.io/human-code-review-2027/) (The New Stack)
+7. [The biggest barrier to agentic AI will be security data, not intelligence](https://thenewstack.io/agentic-ai-security-data/) (The New Stack)
+8. [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (Google DeepMind Blog)
+9. [ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)](https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/) (Lobsters — AI tag)
+10. [11 Muse Alternatives Compared: Which One Works Best for You?](https://blog.n8n.io/muse-alternatives/) (n8n Blog)
+
+
+---
+
+
+## 📅 Digest for 2026-12-27
+
+## Digest fallback for 2026-12-27
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2/) (Latent Space)
+2. [Perplexity’s AI agents audit its code every morning — session switching is now 37% faster](https://thenewstack.io/perplexity-agents-faster-sessions/) (The New Stack)
+3. [An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead](https://thenewstack.io/ruby-ai-agent-debugger/) (The New Stack)
+4. [Earendil, the team behind Pi, thinks coding agents are too lonely](https://thenewstack.io/pi-roam-agent-multiplayer/) (The New Stack)
+5. [2026 Year in Review](https://eugeneyan.com/writing/2026-review) (Eugene Yan)
+6. [Handwritten Digit Recognition](https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition) (Lobsters — AI tag)
+7. [The Grug Brained AI-Developer: An LLM appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) (Lobsters — AI tag)
+8. [Netflix at QCon AI NY 2026: One Infrastructure, Every Model](https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+9. [Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization](https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+10. [AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL](https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+11. [Self-Host Weekly (26 December 2026)](https://selfh.st/weekly/2026-12-26/) (Self-Host Weekly (selfh.st))
+
+
+---
+
+
 ## 📅 Digest for 2026-12-25
 
 ## Digest fallback for 2026-12-25
