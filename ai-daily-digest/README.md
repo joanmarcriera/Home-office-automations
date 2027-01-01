@@ -1,5 +1,32 @@
 # AI Daily Digest
 
+## 📅 Digest for 2027-01-01
+
+## Digest fallback for 2027-01-01
+
+OpenRouter models were unavailable (rate limited or provider error).
+This fallback keeps ingestion moving and preserves source links.
+
+## New items
+
+1. [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) (Simon Willison's Weblog)
+2. [Table-Stakes Software Engineering Security Practices for 2027](https://rockwotj.com/blog/2027-security-practices/) (Tyler Rockwood Blog)
+3. [[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research](https://latent.space/p/ainews-grok-5/) (Latent Space)
+4. [Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)](https://latent.space/p/2026-recap/) (Latent Space)
+5. [Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month](https://thenewstack.io/gemini-flash-price-doubles/) (The New Stack)
+6. [OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”](https://thenewstack.io/brendan-gregg-performance-prompts/) (The New Stack)
+7. [The State of LLMs 2026: What Changed, What Worked, and What’s Next](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) (Ahead of AI (Sebastian Raschka))
+8. [Performance Prompts](https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html) (Lobsters — AI tag)
+9. [FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI) (Lobsters — AI tag)
+10. [DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics](https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+11. [Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses](https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+12. [TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops](https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+13. [Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution](https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering) (InfoQ — AI, ML & Data Engineering)
+
+
+---
+
+
 ## 📅 Digest for 2026-12-31
 
 # AI & Technology Daily Digest
